@@ -1,0 +1,1 @@
+- `manifest.json`: `create-react-app`(which is the command I used to create the React app) creates an inline script but [Google's Content Security Policy (CSP)](https://developer.chrome.com/extensions/contentSecurityPolicy#relaxing) forbids it. `content_security_policy` is needed to relax the default policy.
