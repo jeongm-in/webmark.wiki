@@ -1,3 +1,4 @@
+0. Get [npm](https://nodejs.org/en/) and [Google Chrome](https://www.google.com/chrome/).
 1. Clone the repository.
 2. `npm i` to install dependencies specified in `package.json` (installed in `node_modules` directory)
 3. `npm run build` (Besides bundling, files in the `public` directory gets copied to `build` directory).
