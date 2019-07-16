@@ -1,0 +1,4 @@
+- Did you update the `version` in `manifest.json`?
+- Did you create a new `release` on [Releases page](https://github.com/jeongm-in/webmark/releases)?
+- Did you zip the `build` folder **after the final build**?
+- Did you update `Detailed description` and other assets (`Icon`, `Screenshots`, `Promotional tile images`, etc.) **for all locales**?
